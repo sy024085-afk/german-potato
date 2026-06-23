@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>文化祭屋台 ジャーマンポテト メニュー</title>
+    <style>
+        :root {
+            --primary-color: #d35400; /* 美味しそうなオレンジ・赤系 */
+            --accent-color: #f1c40f;  /* チーズ・ポテトの黄色 */
+            --text-color: #2c3e50;
+            --bg-color: #fdfaf6;
+        }
+
+        body {
+            font-family: 'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', Meiryo, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2rem;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            margin: 0.5rem 0 0 0;
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .category-section {
+            margin-bottom: 3rem;
+        }
+
+        .category-title {
+            font-size: 1.5rem;
+            border-left: 5px solid var(--primary-color);
+            padding-left: 10px;
+            margin-bottom: 1.5rem;
+            color: var(--primary-color);
+            display: flex;
+            align-items: center;
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+
+        @media (min-width: 600px) {
+            .menu-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .menu-card {
+            background: white;
+            border-radius: 8px;
+            padding: 1.5rem;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            border: 1px solid #f1eeea;
+            transition: transform 0.2s;
+        }
+
+        .menu-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .menu-name {
+            font-size: 1.2rem;
+            font-weight: bold;
+            margin-top: 0;
+            margin-bottom: 0.5rem;
+            color: #333;
+            border-bottom: 2px solid var(--accent-color);
+            padding-bottom: 5px;
+            display: inline-block;
+        }
+
+        .menu-description {
+            font-size: 0.95rem;
+            color: #555;
+            margin: 0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            font-size: 0.9rem;
+            color: #888;
+            border-top: 1px solid #e0e0e0;
+            margin-top: 4rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>ほくほくジャーマンポテト屋台</h1>
+        <p>〜極上アレンジで楽しむ、文化祭限定メニュー〜</p>
+    </header>
+
+    <div class="container">
+
+        <section class="category-section">
+            <h2 class="category-title">🍟 王道・アレンジ系</h2>
+            <div class="menu-grid">
+                <div class="menu-card">
+                    <h3 class="menu-name">とろ～りチーズのジャーマンポテト</h3>
+                    <p class="menu-description">仕上げにピザ用チーズ（またはチェダーチーズ）をのせてフタをし、余熱でとろけさせます。間違いない美味しさです。</p>
+                </div>
+                <div class="menu-card">
+                    <h3 class="menu-name">ハニーマスタード・ジャーマンポテト</h3>
+                    <p class="menu-description">味付けに粒マスタードと少しのはちみつを加えます。酸味と甘みが絶妙にマッチして、洋風のおしゃれなおつまみに。</p>
+                </div>
+                <div class="menu-card">
+                    <h3 class="menu-name">カレー風味のジャーマンポテト</h3>
+                    <p class="menu-description">炒める段階でカレー粉を少量プラス。スパイシーな香りが食欲をそそり、ビールやハイボールが止まらなくなります。</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="category-section">
+            <h2 class="category-title">🍝 主食・メインへの進化系</h2>
+            <div class="menu-grid">
+                <div class="menu-card">
+                    <h3 class="menu-name">ジャーマンポテト・ピザ（またはトースト）</h3>
+                    <p class="menu-description">食パンやピザ生地にジャーマンポテトをのせ、マヨネーズとチーズをかけてオーブントースターへ。ボリューム満点の主食になります。</p>
+                </div>
+                <div class="menu-card">
+                    <h3 class="menu-name">ジャーマンポテト・パスタ</h3>
+                    <p class="menu-description">ペペロンチーノの要領でパスタと絡めます。ジャガイモのホクホク感とパスタの炭水化物コンビで大満足の一皿に。</p>
+                </div>
+                <div class="menu-card">
+                    <h3 class="menu-name">ジャーマンポテト・オムレツ（スパニッシュオムレツ風）</h3>
+                    <p class="menu-description">炒めたジャーマンポテトを卵液に混ぜ込み、フライパンで丸く厚焼きにします。ケーキのように切り分ければ、おもてなしにもぴったり。</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="category-section">
+            <h2 class="category-title">🥗 さっぱり・変わり種</h2>
+            <div class="menu-grid">
+                <div class="menu-card">
+                    <h3 class="menu-name">温製ジャーマンポテトサラダ</h3>
+                    <p class="menu-description">炒めたての熱々なジャーマンポテトに、少量のマヨネーズやレモン汁（またはお酢）を和えてサラダ仕立てに。</p>
+                </div>
+                <div class="menu-card">
+                    <h3 class="menu-name">ソーセージ山盛り！本場風ジャーマンポテト</h3>
+                    <p class="menu-description">ベーコンの代わりに（あるいは両方）、粗挽きソーセージをゴロゴロ入れて主菜レベルのボリュームに仕上げます。</p>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 大学文化祭 ジャーマンポテト屋台 All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
